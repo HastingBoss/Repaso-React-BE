@@ -1,0 +1,75 @@
+# 📚 Temas necesarios de cursada - React
+
+---
+
+## ⚛️ Conceptos Fundamentales de React
+
+### 🧩 Componentes
+Los componentes son bloques de construcción reutilizables en React. Pueden ser clases o funciones (los funcionales son el estándar moderno). Devuelven código JSX, que es una mezcla entre HTML y JavaScript, permitiendo crear UI dinámicas.
+📄 Ejemplo: `ejemplos/01-Componentes.jsx`
+
+---
+
+### 🎁 Props
+Acrónimo de "Propiedades". Son argumentos que se pasan de componentes padres a componentes hijos para enviarles datos. Son de sólo lectura (inmutables) en el componente hijo.
+📄 Ejemplo: `ejemplos/02-Props.jsx`
+
+---
+
+### 🔄 Estado (`useState`)
+El hook `useState` permite que un componente "recuerde" un valor entre renderizados. React se entera de que debe actualizar la pantalla cuando cambia este estado usando la función actualizadora `set`. Nunca se modifica el estado directamente — siempre mediante la función setter.
+📄 Ejemplo: `ejemplos/03-EstadoUseState.jsx`
+
+---
+
+### ⚡ Efectos (`useEffect`)
+El hook `useEffect` permite sincronizar un componente con sistemas externos o realizar efectos secundarios (como llamadas a APIs, suscripciones, etc.) al montarse, actualizarse o desmontarse.
+📄 Ejemplo: `ejemplos/04-EfectosUseEffect.jsx`
+
+---
+
+### 🎯 Manejadores de Eventos
+En React configuramos los eventos en camelCase (ej: `onClick`, `onChange`) y pasamos referencias de funciones como manejadores. Nunca llamamos la función directamente (`onClick={fn()}` es incorrecto).
+📄 Ejemplo: `ejemplos/05-ManejadoresEventos.jsx`
+
+---
+
+### 🔀 Renderizado Condicional
+Permite mostrar u ocultar componentes o elementos de la UI basándose en el estado o condiciones. Se usan operadores como `&&` (AND lógico), el operador ternario `? :` o condicionales `if/else` básicos (fuera del return).
+📄 Ejemplo: `ejemplos/06-RenderizadoCondicional.jsx`
+
+---
+
+### 📋 Listas y Keys
+Al mapear arrays de datos a elementos JSX mediante el método `.map()`, React requiere una prop especial llamada `key` para cada elemento (usualmente el ID de la base de datos). Esto permite a React optimizar y saber qué elemento específico fue modificado, añadido o eliminado.
+📄 Ejemplo: `ejemplos/07-ListasYKeys.jsx`
+
+---
+
+### 📝 Formularios
+En React solemos convertir los formularios HTML a componentes controlados, donde el estado de React (`useState`) es la única "fuente de la verdad" para el valor de los `inputs`. 
+📄 Ejemplo: `ejemplos/08-Formularios.jsx`
+
+---
+
+### ⬆️ Elevación de Estado
+Cuando varios componentes necesitan compartir la misma información, el estado se debe "elevar" al componente padre común más cercano para pasarlo hacia abajo vía props junto con su set.
+📄 Ejemplo: `ejemplos/09-ElevacionEstado.jsx`
+
+---
+
+### 🌐 Context API
+Si necesitas compartir datos globales (ej. tema oscuro, usuario logueado) a todo un árbol de componentes sin necesidad de pasarlos manualmente (prop drilling). Consta de `createContext`, un `Provider` y el hook `useContext`.
+📄 Ejemplo: `ejemplos/10-ContextAPI.jsx`
+
+---
+
+### 🛠️ Custom Hooks
+Son funciones JavaScript comunes pero que internamente usan hooks de React (y su nombre debe empezar por `use`). Permiten extraer y reutilizar lógica de componentes fácilmente en la app.
+📄 Ejemplo: `ejemplos/11-CustomHooks.jsx`
+
+---
+
+### 🛣️ React Router DOM
+Librería estándar para crear navegación ("routing") en aplicaciones de una sola página (SPA). Controla qué componente mostrar basándose en la URL sin recargar el navegador entero.
+📄 Ejemplo: `ejemplos/12-ReactRouterDom.jsx`
